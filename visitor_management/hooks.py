@@ -1,7 +1,7 @@
 app_name = "visitor_management"
-app_title = "Visitor Management "
+app_title = "Visitor Management"
 app_publisher = "Teja"
-app_description = "visitor "
+app_description = "manage the guests"
 app_email = "solosolitude3@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "visitor_management",
 # 		"logo": "/assets/visitor_management/logo.png",
-# 		"title": "Visitor Management ",
+# 		"title": "Visitor Management",
 # 		"route": "/visitor_management",
 # 		"has_permission": "visitor_management.api.permission.has_app_permission"
 # 	}
@@ -249,4 +249,12 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+add_to_apps_screen = [
+    {
+        "name": "visitor_management",
+        "logo": "/assets/visitor_management/logo.png",
+        "title": "Visitor Management",
+        "route": "/app/visitor-request",
+    }
+]
 
