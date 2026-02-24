@@ -1,0 +1,89 @@
+{
+ "app": "visitor_management",
+ "creation": "2026-02-18 18:32:09.647819",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "coffee",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "airplay",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Visitor Request ",
+   "link_to": "Visitor Request",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "angry",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Meeting Room",
+   "link_to": "Meeting Room",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "bookmark-check",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Gate Entry ",
+   "link_to": "Gate Entry",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "car-front",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Visitor Log ",
+   "link_to": "Visitor Log",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "cassette-tape",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "visitor ",
+   "link_to": "Visitor",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "web",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "visitor status",
+   "link_to": "visitor-dashboard",
+   "link_type": "Page",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-24 15:55:32.176566",
+ "modified_by": "Administrator",
+ "module": "Visitor Management",
+ "name": "My Workspace",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "My Workspace"
+}

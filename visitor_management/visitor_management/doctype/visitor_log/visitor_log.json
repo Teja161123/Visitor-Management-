@@ -1,0 +1,132 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "visitor_name.-DD-.####",
+ "creation": "2026-02-18 16:59:47.571586",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "visitor_request",
+  "visitor_name",
+  "visitor_type",
+  "phone",
+  "action",
+  "gate",
+  "badge",
+  "column_break_izmw",
+  "company",
+  "entry_time",
+  "exit_time",
+  "requested_employee",
+  "gate_keeper",
+  "photo"
+ ],
+ "fields": [
+  {
+   "fieldname": "visitor_request",
+   "fieldtype": "Link",
+   "label": "Visitor Request ",
+   "options": "Visitor Request"
+  },
+  {
+   "fieldname": "visitor_name",
+   "fieldtype": "Data",
+   "label": "Visitor Name "
+  },
+  {
+   "fetch_from": "visitor_request.visitor_type",
+   "fieldname": "visitor_type",
+   "fieldtype": "Data",
+   "label": "Visitor Type "
+  },
+  {
+   "fetch_from": "visitor_request.phone",
+   "fieldname": "phone",
+   "fieldtype": "Phone",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "action",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Action",
+   "options": "Check-In\nCheck-Out",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_izmw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "visitor_request.company",
+   "fieldname": "company",
+   "fieldtype": "Data",
+   "label": "Company"
+  },
+  {
+   "fieldname": "entry_time",
+   "fieldtype": "Datetime",
+   "label": "Entry time"
+  },
+  {
+   "fieldname": "exit_time",
+   "fieldtype": "Datetime",
+   "label": "Exit Time"
+  },
+  {
+   "fieldname": "requested_employee",
+   "fieldtype": "Link",
+   "label": "Requested Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "gate_keeper",
+   "fieldtype": "Link",
+   "label": "Gate Keeper",
+   "options": "Gate Entry"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "gate",
+   "fieldtype": "Data",
+   "label": "Gate "
+  },
+  {
+   "fieldname": "badge",
+   "fieldtype": "Data",
+   "label": "Badge "
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-24 15:50:22.983755",
+ "modified_by": "Administrator",
+ "module": "Visitor Management",
+ "name": "Visitor Log",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

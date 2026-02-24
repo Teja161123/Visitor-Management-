@@ -1,0 +1,22 @@
+{
+ "app": "visitor_management",
+ "bg_color": "blue",
+ "creation": "2026-02-23 10:46:42.049885",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_image": "",
+ "icon_type": "App",
+ "idx": 0,
+ "label": "Visitor application",
+ "link_to": "My Workspace",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-02-23 16:00:24.843524",
+ "modified_by": "Administrator",
+ "name": "Visitor application",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "sidebar": "My Workspace",
+ "standard": 1
+}

@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2026-02-24 15:35:18.143446",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-24 15:53:52.040559",
+ "modified_by": "Administrator",
+ "module": "Visitor Management",
+ "name": "visitor-dashboard",
+ "owner": "Administrator",
+ "page_name": "visitor-dashboard",
+ "roles": [
+  {
+   "role": "All"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "Visitor status"
+}

@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "autoname": "Visitor Type : visitor_type",
+ "creation": "2026-02-18 17:56:33.615747",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "visitor_type",
+  "requires_approval",
+  "approval_role",
+  "auto_approve",
+  "validity",
+  "auto_submit_after_approval"
+ ],
+ "fields": [
+  {
+   "fieldname": "visitor_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Visitor Type",
+   "options": "Candidate\nCustomer\nContractor\nSupplier",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "requires_approval",
+   "fieldtype": "Check",
+   "label": "Requires Approval"
+  },
+  {
+   "fieldname": "approval_role",
+   "fieldtype": "Link",
+   "label": "Approval Role",
+   "options": "Role"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_approve",
+   "fieldtype": "Check",
+   "label": "Auto Approve"
+  },
+  {
+   "fieldname": "validity",
+   "fieldtype": "Int",
+   "label": "Validity",
+   "length": 24
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_submit_after_approval",
+   "fieldtype": "Check",
+   "label": "Auto Submit After Approval"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-19 10:14:20.570724",
+ "modified_by": "Administrator",
+ "module": "Visitor Management",
+ "name": "Visitor Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

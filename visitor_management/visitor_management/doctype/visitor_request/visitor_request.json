@@ -1,0 +1,331 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "visitor_type-.####",
+ "creation": "2026-02-18 09:34:08.835312",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_sa0k",
+  "visitor_name",
+  "email",
+  "visitor_type",
+  "phone",
+  "purpose_of_visit",
+  "job_opening",
+  "column_break_mtyb",
+  "id_type",
+  "id_number",
+  "is_vip",
+  "date_of_visit",
+  "time_of_visit",
+  "is_existing",
+  "existing_visitor",
+  "photo",
+  "section_break_oflp",
+  "company",
+  "nda",
+  "business_document",
+  "host_employee_tab",
+  "employee_details_section",
+  "employee",
+  "meeting_room",
+  "amended_from",
+  "tab_2_tab",
+  "system_details_section",
+  "status",
+  "qr_code",
+  "qr_token",
+  "check_in_time",
+  "check_out_time",
+  "expiry_time",
+  "hospitality_tab",
+  "is_accomodation_required",
+  "is_travel_required",
+  "requirements_needed"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_sa0k",
+   "fieldtype": "Section Break",
+   "label": "Visitor Details"
+  },
+  {
+   "fieldname": "visitor_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Visitor Name ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Data",
+   "label": "Company"
+  },
+  {
+   "fieldname": "visitor_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Visitor Type ",
+   "options": "Contractor\nCandidate\nSupplier\nCustomer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Phone",
+   "label": "Phone ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "purpose_of_visit",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Purpose Of Visit ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_mtyb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "id_type",
+   "fieldtype": "Select",
+   "label": "Id Type",
+   "options": "Aadhaar\nPAN\nCompany Id\nPassport",
+   "reqd": 1
+  },
+  {
+   "fieldname": "id_number",
+   "fieldtype": "Data",
+   "label": "Id Number ",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_vip",
+   "fieldtype": "Check",
+   "label": "Is VIP"
+  },
+  {
+   "fieldname": "date_of_visit",
+   "fieldtype": "Date",
+   "label": "Date Of Visit ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "time_of_visit",
+   "fieldtype": "Time",
+   "label": "Time of Visit ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee_details_section",
+   "fieldtype": "Section Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Requested Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Visitor Request",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nApproved\nRejected\nCheck-In\nCheck-Out",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "meeting_room",
+   "fieldtype": "Link",
+   "label": "Meeting Room",
+   "options": "Meeting Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "System"
+  },
+  {
+   "fieldname": "system_details_section",
+   "fieldtype": "Section Break",
+   "label": "System details"
+  },
+  {
+   "fieldname": "qr_code",
+   "fieldtype": "Attach Image",
+   "label": "QR Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "check_in_time",
+   "fieldtype": "Datetime",
+   "label": "Check In Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "check_out_time",
+   "fieldtype": "Datetime",
+   "label": "Check Out Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "qr_token",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "QR Token",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "host_employee_tab",
+   "fieldtype": "Tab Break",
+   "label": "Host Employee"
+  },
+  {
+   "fieldname": "expiry_time",
+   "fieldtype": "Datetime",
+   "label": "Expiry Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_oflp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "nda",
+   "fieldtype": "Attach Image",
+   "label": "NDA"
+  },
+  {
+   "fieldname": "business_document",
+   "fieldtype": "Attach Image",
+   "label": "Business Document"
+  },
+  {
+   "fieldname": "hospitality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Hospitality"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_accomodation_required",
+   "fieldtype": "Check",
+   "label": "Is Accomodation Required"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_travel_required",
+   "fieldtype": "Check",
+   "label": "Is Travel Required "
+  },
+  {
+   "fieldname": "requirements_needed",
+   "fieldtype": "Small Text",
+   "label": "Requirements Needed"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_existing",
+   "fieldtype": "Check",
+   "label": "Is Existing"
+  },
+  {
+   "depends_on": "eval:doc.is_existing == 1",
+   "fieldname": "existing_visitor",
+   "fieldtype": "Link",
+   "label": "Existing Visitor ",
+   "options": "Visitor"
+  },
+  {
+   "depends_on": "eval:doc.visitor_type == \"Candidate\"",
+   "fieldname": "job_opening",
+   "fieldtype": "Link",
+   "label": "Job Opening ",
+   "options": "Job Opening"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-02-24 14:52:59.938012",
+ "modified_by": "Administrator",
+ "module": "Visitor Management",
+ "name": "Visitor Request",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hod",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
