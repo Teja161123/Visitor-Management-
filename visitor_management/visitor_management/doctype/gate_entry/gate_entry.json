@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "visitor_type._DD-.###",
+ "creation": "2026-02-18 17:01:04.000804",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "qr_token",
+  "visitor_request",
+  "gate_keeper",
+  "entry_time",
+  "exit_time",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "qr_token",
+   "fieldtype": "Data",
+   "label": "QR Token"
+  },
+  {
+   "fieldname": "visitor_request",
+   "fieldtype": "Link",
+   "label": "Visitor Request",
+   "options": "Visitor Request"
+  },
+  {
+   "fieldname": "gate_keeper",
+   "fieldtype": "Link",
+   "label": "Gate Keeper ",
+   "options": "User"
+  },
+  {
+   "fieldname": "entry_time",
+   "fieldtype": "Datetime",
+   "label": "Entry Time"
+  },
+  {
+   "fieldname": "exit_time",
+   "fieldtype": "Datetime",
+   "label": "Exit Time "
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Check-In\nCheck-Out",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-23 12:24:52.055686",
+ "modified_by": "Administrator",
+ "module": "Visitor Management",
+ "name": "Gate Entry",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
